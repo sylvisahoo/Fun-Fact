@@ -9,7 +9,6 @@
 7. Ensure all new features are tested before merging code.
 8. Follow the project's coding standards and folder structure.
 9. Do not commit any code without my permission.
-10. Update relevant documentation whenever functionality changes.
 
 
 
